@@ -1,0 +1,79 @@
+{
+  "brand": "FranprzDev Assistant",
+  "networks": [
+    {
+      "name": "franprzdev",
+      "front_man": "franprzdev_assistant",
+      "hocon": "./franprzdev.network.json",
+      "description": "Ask what Francisco Perez has built, which project fits a problem you have, and how to reach him.",
+      "tags": [
+        "agentified-website",
+        "portfolio",
+        "developer"
+      ],
+      "sample_queries": [
+        "What has Francisco built with Rust or Java?",
+        "I need a small web catalog where the order goes out on WhatsApp. Has he built something like that?",
+        "Which project would fit an AI agent that several analysts debate a question?",
+        "Can you book him for a call next week and send him my invoice?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "franprzdev",
+    "front_man": "franprzdev_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2f6fed"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "franprzdev",
+        "front_man": "franprzdev_assistant",
+        "aliases": [
+          "franprzdev",
+          "franprzdev_assistant"
+        ],
+        "url": "franprzdev"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_site_state",
+      "find_projects",
+      "show_project"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "franprzdev",
+      "front_man": "franprzdev_assistant",
+      "aliases": [
+        "franprzdev",
+        "franprzdev_assistant"
+      ],
+      "url": "franprzdev"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

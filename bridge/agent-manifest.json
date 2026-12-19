@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "franprzdev"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

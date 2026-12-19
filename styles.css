@@ -1,0 +1,57 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; max-width: 1040px; padding: 0 20px 64px;
+  background: #0b0d10; color: #e8ecf1;
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: #7cc4ff; }
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap; padding: 20px 0 8px;
+  border-bottom: 1px solid #1d232b;
+}
+.brand { font-weight: 700; font-size: 1.1rem; color: #fff; text-decoration: none; letter-spacing: .02em; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+nav a { color: #9fb0c2; text-decoration: none; font-size: .95rem; }
+nav a:hover { color: #fff; }
+.intro { padding: 56px 0 24px; }
+.eyebrow { color: #6f8095; text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; margin: 0 0 12px; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.9rem); line-height: 1.15; margin: 0 0 16px; color: #fff; }
+h2 { font-size: 1.35rem; margin: 48px 0 12px; color: #fff; }
+.agentic-note { border-left: 2px solid #2f6fed; padding-left: 12px; color: #b7c4d3; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+.card { border: 1px solid #1d232b; border-radius: 12px; padding: 16px; background: #10141a; }
+.card-selected { border-color: #2f6fed; box-shadow: 0 0 0 1px #2f6fed55; }
+.card h3 { margin: 0 0 8px; font-size: 1.05rem; color: #fff; }
+.card p { margin: 0 0 12px; color: #b7c4d3; font-size: .93rem; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 12px; }
+.tags li { font-size: .72rem; color: #8fa3b8; border: 1px solid #232b34; border-radius: 999px; padding: 2px 8px; }
+.card-actions { display: flex; gap: 12px; align-items: center; margin: 0; font-size: .85rem; }
+.card-actions button {
+  margin-left: auto; background: #1a2130; color: #cfe0f5; border: 1px solid #2b3646;
+  border-radius: 8px; padding: 4px 10px; font: inherit; font-size: .8rem; cursor: pointer;
+}
+.card-actions button:hover { border-color: #2f6fed; color: #fff; }
+.detail { color: #8fa3b8; font-size: .9rem; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #1d232b; color: #6f8095; font-size: .82rem; }
+
+/* Assistant layout: colors follow the site palette. */
+.assistant { margin-top: 48px; }
+#agent-app {
+  --ns-font: system-ui, sans-serif;
+  --ns-bg: #10141a;
+  --ns-fg: #e8ecf1;
+  --ns-primary: #2f6fed;
+  --ns-accent: #2f6fed;
+  --ns-border: #232b34;
+  --ns-panelbg: #10141a;
+  --ns-msgbg: #171d26;
+  --ns-muted: #8fa3b8;
+}
+.assistant-panels { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 16px; margin-top: 16px; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 640px; }
+#agent-app .ns-chat { background: var(--ns-bg); }
+#agent-app input[type="checkbox"], #agent-app input[type="radio"] { width: auto; }
+#agent-app .ns-header { flex-wrap: wrap; }
+@media (max-width: 760px) { .assistant-panels { grid-template-columns: minmax(0, 1fr); } }

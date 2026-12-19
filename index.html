@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Francisco Perez (FranprzDev), developer in Tucuman, Argentina: web apps, MCP servers and AI agents. This site is an open agentic website, so visitors and other sites' agents can ask about the work.">
+    <title>FranprzDev - Francisco Perez</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#top">FranprzDev</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#assistant">Ask</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="intro">
+        <p class="eyebrow">San Miguel de Tucuman, Argentina</p>
+        <h1>Francisco Perez builds web apps, MCP servers and AI agents.</h1>
+        <p>Systems engineering student at UTN, working mostly in TypeScript, Java and Rust, deploying on Cloudflare Workers, Vercel and Postgres.</p>
+        <p class="agentic-note">This is an open agentic website: the assistant below runs in your browser with your own model key, and other agentic sites can ask it about this work.</p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <p id="project-detail" class="detail" role="status">Pick a project, or ask the assistant about one.</p>
+        <div id="projects-list" class="grid">
+          <noscript>Please enable JavaScript to see the projects and use the assistant.</noscript>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p id="about-text">I am a developer in San Miguel de Tucuman and a systems engineering student at UTN (Facultad Regional Tucuman). I build products end to end: a browser front end, a small API, and increasingly an agent or an MCP server behind it, so other software can use the same work.</p>
+        <p id="about-stack">Working stack: TypeScript, Java, Rust, Next.js, Cloudflare Workers, Postgres and MCP.</p>
+      </section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask FranprzDev</h2>
+        <p>Ask what these projects do, which one fits a problem you have, what stack they use, or how to get in touch. The assistant reads only this page.</p>
+        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. Nothing is sent anywhere else, and the site does not pay for the model calls.</p>
+        <p id="assistant-status" role="status">Connecting the assistant... If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p id="contact-text">Email <a href="mailto:franciscoperezdeveloper@gmail.com">franciscoperezdeveloper@gmail.com</a>. Code on <a href="https://github.com/FranprzDev" rel="noopener">GitHub</a>, shorter version of this page at <a href="https://franprz.vercel.app" rel="noopener">franprz.vercel.app</a>.</p>
+      </section>
+    </main>
+    <footer>FranprzDev - Francisco Perez - an open agentic website for the Open Agentic Web Challenge.</footer>
+  </body>
+</html>
