@@ -124,6 +124,7 @@ export class App {
    */
   static CONTACT = {
     email: "franciscoperezdeveloper@gmail.com",
+    booking: "https://cal.com/franprzdev",
     github: "https://github.com/FranprzDev",
     portfolio: "https://franprz.vercel.app",
   };
